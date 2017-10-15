@@ -1,1 +1,0 @@
-http://www.color-hex.com/color-palette/5268
