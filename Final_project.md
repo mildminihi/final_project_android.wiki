@@ -3,6 +3,8 @@
 
 ในปัจจุบันแอพพลิเคชั่นช่วยในการโฟกัสการทำงานอย่างเช่นพวกตระกูลPomodoro ก็มีเยอะแยะมากมายแต่ส่วนมากจะเป็นในรูปแบบเดิมๆใช้ไปนานๆก็เบื่อเราเลยคิดแอพพลิเคชั่นแบบผสมผสานระหว่าง Pomodoro และ RPG เข้าด้วยกันเพื่อให้การใช้งานแอพพลิเคชั่นไม่น่าเบื่อ
 
+# Pomodoro Knight
+
 ## Function การทำงาน
 * Login เข้าสู่ระบบผ่าน Facebook
 * กำหนดชื่อตัวละครของเราได้
@@ -12,3 +14,24 @@
 * เก็บสถิติการใช้งานในแต่ละครั้ง
 * นำสถิติไปเป็น Achievements
 * แชร์ Achievement ลงFacebook
+
+# Wire frame ของแอพ
+![](https://github.com/mildminihi/final_project_android/blob/master/art/wireframe.PNG)
+
+![Login page](https://github.com/mildminihi/final_project_android/blob/master/art/login.PNG)
+![](https://github.com/mildminihi/final_project_android/blob/master/art/main.PNG)
+![](https://github.com/mildminihi/final_project_android/blob/master/art/create.PNG)
+![](https://github.com/mildminihi/final_project_android/blob/master/art/listhaveitem.PNG)
+![](https://github.com/mildminihi/final_project_android/blob/master/art/timefirst.PNG)
+![](https://github.com/mildminihi/final_project_android/blob/master/art/timerhave.PNG)
+
+## API ที่ใช้
+* Login Facebook
+* Share Facebook
+* Glide
+* Room
+* Firebase authen
+
+## ชุดการทดสอบ
+* ชุดการทดสอบ Validate input ในหน้า Create Tasks
+* ชุดการทดสอบ สุ่มเลขการทำงานเสร็จสิ้น(Tasks Done) ตั้งแต่ 1 - 100 มา 21 จำนวน เพื่่อดูว่า Rank ที่ได้จะถูกต้องไหม
