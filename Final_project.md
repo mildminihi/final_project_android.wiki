@@ -35,3 +35,6 @@
 ## ชุดการทดสอบ
 * ชุดการทดสอบ Validate input ในหน้า Create Tasks
 * ชุดการทดสอบ สุ่มเลขการทำงานเสร็จสิ้น(Tasks Done) ตั้งแต่ 1 - 100 มา 21 จำนวน เพื่่อดูว่า Rank ที่ได้จะถูกต้องไหม
+
+## APK Download
+https://www.dropbox.com/s/efs6ipjwrtt347a/app-debug.apk?dl=0
