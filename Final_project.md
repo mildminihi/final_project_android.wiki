@@ -26,11 +26,9 @@
 ![](https://github.com/mildminihi/final_project_android/blob/master/art/timerhave.PNG)
 
 ## API ที่ใช้
-* Login Facebook
-* Share Facebook
-* Glide
-* Room
-* Firebase authen
+* Login Facebook : https://developers.facebook.com/docs/facebook-login/android
+* Share Facebook : https://developers.facebook.com/docs/sharing/android
+* Firebase authen : https://firebase.google.com/docs/auth/android/start/
 
 ## ชุดการทดสอบ
 * ชุดการทดสอบ Validate input ในหน้า Create Tasks
