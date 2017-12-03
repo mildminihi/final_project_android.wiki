@@ -18,12 +18,12 @@
 # Wire frame ของแอพ
 ![](https://github.com/mildminihi/final_project_android/blob/master/art/wireframe.PNG)
 
-![Login page](https://github.com/mildminihi/final_project_android/blob/master/art/login.PNG)
-![](https://github.com/mildminihi/final_project_android/blob/master/art/main.PNG)
-![](https://github.com/mildminihi/final_project_android/blob/master/art/create.PNG)
-![](https://github.com/mildminihi/final_project_android/blob/master/art/listhaveitem.PNG)
-![](https://github.com/mildminihi/final_project_android/blob/master/art/timefirst.PNG)
-![](https://github.com/mildminihi/final_project_android/blob/master/art/timerhave.PNG)
+![Login](https://github.com/mildminihi/final_project_android/blob/master/art/login.PNG)
+![menu](https://github.com/mildminihi/final_project_android/blob/master/art/menu.PNG)
+![main](https://github.com/mildminihi/final_project_android/blob/master/art/main.PNG)
+![list](https://github.com/mildminihi/final_project_android/blob/master/art/listfirst.PNG)
+![create](https://github.com/mildminihi/final_project_android/blob/master/art/create.PNG)
+![time](https://github.com/mildminihi/final_project_android/blob/master/art/timerhave.PNG)
 
 ## API ที่ใช้
 * Login Facebook : https://developers.facebook.com/docs/facebook-login/android
