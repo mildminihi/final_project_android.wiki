@@ -1,10 +1,25 @@
+<p align="center">
+    <a href="https://play.google.com/store/apps/details?id=wanroj.supanat.pomodoro_knight">
+    <img src="https://github.com/mildminihi/final_project_android/blob/master/art/featuregp.png" alt="feturephoto" height="400" width="1024">
+    </a>
+</p>
+
+<p align="center">
+    <img alt="logo" title="Google Play" src="https://github.com/mildminihi/final_project_android/blob/master/art/logo_final.png" height="100" width="100">
+</p>
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=wanroj.supanat.pomodoro_knight">
+    <img alt="Google Play" title="Google Play" src="http://i.imgur.com/mtGRPuM.png" width="140">
+  </a>
+</p>
+
+
 > เคยไหมกับการตั้งใจจะทำอะไรแล้วเกิดสมาธิหลุดกับสิ่งที่ทำอยู่เช่นกำลังอ่านหนังสือแต่เผลอแปปเดียวก็หยิบโทรศัพท์มาเล่น
 > แอพพลิเคชั่นนี้จะช่วยให้คุณไม่หลุดโฟกัสไปจากสิ่งที่ทำอยู่แอพนั้นก็คือ Pomodoro Knight
 
 ในปัจจุบันแอพพลิเคชั่นช่วยในการโฟกัสการทำงานอย่างเช่นพวกตระกูลPomodoro ก็มีเยอะแยะมากมายแต่ส่วนมากจะเป็นในรูปแบบเดิมๆใช้ไปนานๆก็เบื่อเราเลยคิดแอพพลิเคชั่นแบบผสมผสานระหว่าง Pomodoro และ RPG เข้าด้วยกันเพื่อให้การใช้งานแอพพลิเคชั่นไม่น่าเบื่อ
 
 # Pomodoro Knight
-![](https://github.com/mildminihi/final_project_android/blob/master/art/logo_final.png)
 
 ## Function การทำงาน
 * Login เข้าสู่ระบบผ่าน Facebook
@@ -38,3 +53,6 @@
 
 ## APK Download
 https://www.dropbox.com/s/efs6ipjwrtt347a/app-debug.apk?dl=0
+
+## Avialable on Google Play
+https://play.google.com/store/apps/details?id=wanroj.supanat.pomodoro_knight
