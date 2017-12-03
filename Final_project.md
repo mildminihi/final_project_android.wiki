@@ -31,8 +31,10 @@
 * นำสถิติไปเป็น Achievements
 * แชร์ Achievement ลงFacebook
 
-# Wire frame ของแอพ
+## Wire frame ของแอพ
 ![](https://github.com/mildminihi/final_project_android/blob/master/art/wireframe.PNG)
+
+## การออกแบบหน้าจอ
 
 ![Login](https://github.com/mildminihi/final_project_android/blob/master/art/login.PNG)
 ![menu](https://github.com/mildminihi/final_project_android/blob/master/art/menu.PNG)
