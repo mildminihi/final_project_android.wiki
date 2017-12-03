@@ -4,6 +4,7 @@
 ในปัจจุบันแอพพลิเคชั่นช่วยในการโฟกัสการทำงานอย่างเช่นพวกตระกูลPomodoro ก็มีเยอะแยะมากมายแต่ส่วนมากจะเป็นในรูปแบบเดิมๆใช้ไปนานๆก็เบื่อเราเลยคิดแอพพลิเคชั่นแบบผสมผสานระหว่าง Pomodoro และ RPG เข้าด้วยกันเพื่อให้การใช้งานแอพพลิเคชั่นไม่น่าเบื่อ
 
 # Pomodoro Knight
+![](https://github.com/mildminihi/final_project_android/blob/master/art/logo_final.png)
 
 ## Function การทำงาน
 * Login เข้าสู่ระบบผ่าน Facebook
