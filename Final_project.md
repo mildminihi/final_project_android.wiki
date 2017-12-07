@@ -72,18 +72,7 @@
         }
     }
 * Firebase authen : https://firebase.google.com/docs/auth/android/start/<br>
- ````firebaseAuth = FirebaseAuth.getInstance();
-        firebaseAuthListener = new FirebaseAuth.AuthStateListener() {
-            @Override
-            public void onAuthStateChanged(@NonNull FirebaseAuth firebaseAuth) {
-                FirebaseUser user = firebaseAuth.getCurrentUser();
-                if (user != null) {
-                    goMainScreen();
-                }
-            }
-        };
-    }
-*
+
 ## ชุดการทดสอบ
 * ชุดการทดสอบ Validate input ในหน้า Create Tasks
 * ชุดการทดสอบ สุ่มเลขการทำงานเสร็จสิ้น(Tasks Done) ตั้งแต่ 1 - 100 มา 21 จำนวน เพื่่อดูว่า Rank ที่ได้จะถูกต้องไหม
