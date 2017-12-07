@@ -44,10 +44,46 @@
 ![time](https://github.com/mildminihi/final_project_android/blob/master/art/timerhave.PNG)
 
 ## API ที่ใช้
-* Login Facebook : https://developers.facebook.com/docs/facebook-login/android
-* Share Facebook : https://developers.facebook.com/docs/sharing/android
-* Firebase authen : https://firebase.google.com/docs/auth/android/start/
+* Login Facebook : https://developers.facebook.com/docs/facebook-login/android<br>
+    ````loginButton.registerCallback(callbackManager, new FacebookCallback<LoginResult>() {
+            @Override
+            public void onSuccess(LoginResult loginResult) {
+                handleFacebookAccessToken(loginResult.getAccessToken());
+            }
 
+            @Override
+            public void onCancel() {
+                Toast.makeText(getApplicationContext(), R.string.cancel_login, Toast.LENGTH_SHORT).show();
+            }
+
+            @Override
+            public void onError(FacebookException error) {
+                Toast.makeText(getApplicationContext(), R.string.error_login, Toast.LENGTH_SHORT).show();
+            }
+        });
+* Share Facebook : https://developers.facebook.com/docs/sharing/android <br>
+    ````private void createShareIntent(Uri uriImage) {
+        Intent shareIntent = new Intent(Intent.ACTION_SEND);
+        shareIntent.setType("image/*");
+        shareIntent.putExtra(Intent.EXTRA_STREAM, uriImage);
+        try {
+            startActivity(Intent.createChooser(shareIntent, " How do you want to share? "));
+        } catch (ActivityNotFoundException e) {
+        }
+    }
+* Firebase authen : https://firebase.google.com/docs/auth/android/start/<br>
+ ````firebaseAuth = FirebaseAuth.getInstance();
+        firebaseAuthListener = new FirebaseAuth.AuthStateListener() {
+            @Override
+            public void onAuthStateChanged(@NonNull FirebaseAuth firebaseAuth) {
+                FirebaseUser user = firebaseAuth.getCurrentUser();
+                if (user != null) {
+                    goMainScreen();
+                }
+            }
+        };
+    }
+*
 ## ชุดการทดสอบ
 * ชุดการทดสอบ Validate input ในหน้า Create Tasks
 * ชุดการทดสอบ สุ่มเลขการทำงานเสร็จสิ้น(Tasks Done) ตั้งแต่ 1 - 100 มา 21 จำนวน เพื่่อดูว่า Rank ที่ได้จะถูกต้องไหม
