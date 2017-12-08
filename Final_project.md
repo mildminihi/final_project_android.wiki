@@ -35,13 +35,19 @@
 ![](https://github.com/mildminihi/final_project_android/blob/master/art/wireframe.PNG)
 
 ## การออกแบบหน้าจอ
-
-![Login](https://github.com/mildminihi/final_project_android/blob/master/art/login.PNG)
-![menu](https://github.com/mildminihi/final_project_android/blob/master/art/menu.PNG)
-![main](https://github.com/mildminihi/final_project_android/blob/master/art/main.PNG)
-![list](https://github.com/mildminihi/final_project_android/blob/master/art/listfirst.PNG)
-![create](https://github.com/mildminihi/final_project_android/blob/master/art/create.PNG)
-![time](https://github.com/mildminihi/final_project_android/blob/master/art/timerhave.PNG)
+ออกแบบด้วยความเรียบง่ายโดยใช้โทนสี ดำแดง เน้นใช้งานง่าย<br>
+![Login](https://github.com/mildminihi/final_project_android/blob/master/art/login.PNG)<br>
+หน้าแรกล้อคอินเข้าสู่ระบบผ่าน Facebook <br>
+![main](https://github.com/mildminihi/final_project_android/blob/master/art/main.PNG)<br>
+หน้า Profile แสดงรายละเอียดต่าง งานที่ทำเสร็จแล้ว งานที่กำลังจะทำทั้งหมด บอก rank และสามารถแชร์ขึ้น Facebook ได้ <br>
+![menu](https://github.com/mildminihi/final_project_android/blob/master/art/menu.PNG)<br>
+เมนูในการเลือกไปที่หน้าต่างๆ<br>
+![list](https://github.com/mildminihi/final_project_android/blob/master/art/listfirst.PNG)<br>
+หน้านี้ไว้เก็บรายละเอียดของ Task ต่างๆที่สร้างไว้ สามารถเพิ่ม หรือ ลบ Task ได้<br>
+![create](https://github.com/mildminihi/final_project_android/blob/master/art/create.PNG)<br>
+หน้าที่ใช้ในการสร้าง Task <br>
+![time](https://github.com/mildminihi/final_project_android/blob/master/art/timerhave.PNG)<br>
+หน้าที่ใช้ในการทำ task ตามเวลาที่กำหนดไว้โดยจะมีเสียงแจ้งเตือนเวลาเสร็จ
 
 ## API ที่ใช้
 * Login Facebook : https://developers.facebook.com/docs/facebook-login/android<br>
